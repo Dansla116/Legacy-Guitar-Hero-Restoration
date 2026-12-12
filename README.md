@@ -1,4 +1,4 @@
-This project is dedicated to adding full-band charts to all the tracks from the original Guitar Hero games that never appeared in later games that had the full-band experience.  Those games featured a total of 402 tracks.  While 208 of those were featured in either a later Guitar Hero (World Tour and beyond) or a Rock Band game, the other 194 were not.  Below is a list of tracks - grouped first by level of progress and then by original game.
+This project is dedicated to adding full-band charts to all the tracks from the original Guitar Hero games that never appeared in later games that had the full-band experience.  Those games featured a total of 402 tracks.  While 209 of those were featured in either a later Guitar Hero (World Tour and beyond) or a Rock Band game, the other 193 were not.  Below is a list of tracks - grouped first by level of progress and then by original game.
 
 ---
 
@@ -6,7 +6,7 @@ This project is dedicated to adding full-band charts to all the tracks from the 
 
 ---
 
-# 🟢 Complete _(18/194)_
+# 🟢 Complete _(18/193)_
 These tracks have charts for all four difficulties for the main band (Guitar, Bass, Drums, Vocals).  Instrumetal songs without vocals will also appear here.  These are considered complete, but may still benefit from rhythm, keys, or harmonies.
 
 ### Guitar Hero:
@@ -89,7 +89,7 @@ _(none)_
 
 ---
 
-# 🟡 Any Additional Chart and Lyrics _(71/194)_
+# 🟡 Any Additional Chart and Lyrics _(70/193)_
 These tracks have one or more charts not included in the original game and lyrics (but no pitch).  Also includes instrumentals as their lyrics are technically complete.
 
 ### Guitar Hero:
@@ -160,128 +160,125 @@ These tracks have one or more charts not included in the original game and lyric
     - JohnieCanine - Expert Drums, Lyrics
 23. Dope - Nothing for Me Here
     - JohnieCanine - Expert Drums, Lyrics
-24. Eric Johnson - Cliffs of Dover
-    - _(instrumental)_
+24. Gallows - In the Belly of a Shark
     - JohnieCanine - Expert Drums, Lyrics
-25. Gallows - In the Belly of a Shark
+25. Hellacopters, The - I'm in the Band
     - JohnieCanine - Expert Drums, Lyrics
-26. Hellacopters, The - I'm in the Band
-    - JohnieCanine - Expert Drums, Lyrics
-27. Héroes del Silencio - Avalancha
+26. Héroes del Silencio - Avalancha
     - _(original has rhythm instead of bass)_
     - JohnieCanine - Expert Drums, Lyrics
-28. In Flames - Take This Life
+27. In Flames - Take This Life
     - JohnieCanine - Expert Drums, Lyrics
-29. L.A. Slum Lords - Down N' Dirty
+28. L.A. Slum Lords - Down N' Dirty
     - JohnieCanine - Expert Drums, Lyrics
-30. Lions - Metal Heavy Lady
+29. Lions - Metal Heavy Lady
     - JohnieCanine - Expert Drums, Lyrics
-31. Matchbook Romance - Monsters
+30. Matchbook Romance - Monsters
     - JohnieCanine - Expert Drums, Lyrics
-32. Naast - Mauvais Garçon
+31. Naast - Mauvais Garçon
     - JohnieCanine - Expert Drums, Lyrics
-33. Revolverheld - Generation Rock
+32. Revolverheld - Generation Rock
     - JohnieCanine - Expert Drums, Lyrics
-34. Rolling Stones, The - Paint It Black
+33. Rolling Stones, The - Paint It Black
     - JohnieCanine - Expert Drums
     - FreestyleGames (Guitar Hero TV) - Lyrics, Pitch
-35. Scouts of St. Sebastian - In Love
+34. Scouts of St. Sebastian - In Love
     - JohnieCanine - Expert Drums, Lyrics
-36. Senses Fail - Can't Be Saved
+35. Senses Fail - Can't Be Saved
     - JohnieCanine - Expert Drums, Lyrics
-37. Sleeping, The - Don't Hold Back
+36. Sleeping, The - Don't Hold Back
     - JohnieCanine - Expert Drums, Lyrics
-38. Stone Roses, The - She Bangs the Drums
+37. Stone Roses, The - She Bangs the Drums
     - JohnieCanine - Expert Drums, Lyrics
-39. Superbus - Radio Song
+38. Superbus - Radio Song
     - JohnieCanine - Expert Drums, Lyrics
-40. ZZ Top - La Grange
+39. ZZ Top - La Grange
     - JohnieCanine - Expert Drums, Lyrics
 
 ### Guitar Hero III: Legends of Rock DLC:
-41. AFI - Carcinogen Crush
+40. AFI - Carcinogen Crush
     - JohnieCanine - Expert Drums, Lyrics
-42. Coldplay - Violet Hill
+41. Coldplay - Violet Hill
     - JohnieCanine - Expert Drums, Lyrics
-43. Def Leppard - Nine Lives
+42. Def Leppard - Nine Lives
     - JohnieCanine - Expert Drums, Lyrics
-44. Die Fantastischen Vier - Ernten Was Wir Säen
+43. Die Fantastischen Vier - Ernten Was Wir Säen
     - JohnieCanine - Expert Drums, Lyrics
-45. Dropkick Murphys - (F)lannigan's Ball
+44. Dropkick Murphys - (F)lannigan's Ball
     - JohnieCanine - Expert Drums, Lyrics
-46. Dropkick Murphys - Famous For Nothing
+45. Dropkick Murphys - Famous For Nothing
     - JohnieCanine - Expert Drums, Lyrics
-47. Dropkick Murphys - Johnny, I Hardly Knew Ya
+46. Dropkick Murphys - Johnny, I Hardly Knew Ya
     - JohnieCanine - Expert Drums, Lyrics
-48. Extremoduro - So Payaso
+47. Extremoduro - So Payaso
     - _(original has rhythm instead of bass)_
     - JohnieCanine - Expert Drums, Lyrics
-49. Flyleaf - Tina
+48. Flyleaf - Tina
     - JohnieCanine - Expert Drums, Lyrics
-50. Marilyn Manson - Putting Holes in Happiness (Nick Zinner Remix)
+49. Marilyn Manson - Putting Holes in Happiness (Nick Zinner Remix)
     - JohnieCanine - Expert Drums, Lyrics
-51. Martin O'Donnell and Michael Salvatori - Halo Theme MJOLNIR Mix (ft. Steve Vai)
-    - _(original has rhythm instead of bass)_
-    - _(instrumental)_
-    - JohnieCanine - Expert Drums, Lyrics
-52. Mastodon - Sleeping Giant
-    - JohnieCanine - Expert Drums, Lyrics
-53. Muse - Stockholm Syndrome
-    - JohnieCanine - Expert Drums, Lyrics
-54. Slash - Slash Guitar Battle
+50. Martin O'Donnell and Michael Salvatori - Halo Theme MJOLNIR Mix (ft. Steve Vai)
     - _(original has rhythm instead of bass)_
     - _(instrumental)_
     - JohnieCanine - Expert Drums, Lyrics
-55. Steve Ouimette - Devil Went Down to Georgia, The
+51. Mastodon - Sleeping Giant
+    - JohnieCanine - Expert Drums, Lyrics
+52. Muse - Stockholm Syndrome
+    - JohnieCanine - Expert Drums, Lyrics
+53. Slash - Slash Guitar Battle
+    - _(original has rhythm instead of bass)_
+    - _(instrumental)_
+    - JohnieCanine - Expert Drums, Lyrics
+54. Steve Ouimette - Devil Went Down to Georgia, The
     - _(original has rhythm instead of bass)_
     - 4EverfreeBrony - Expert Bass
     - JohnieCanine - Expert Drums, Lyrics
-56. Steve Ouimette - We Three Kings
+55. Steve Ouimette - We Three Kings
     - _(original has rhythm instead of bass)_
     - _(instrumental)_
     - JohnieCanine - Expert Drums, Lyrics
-57. Thrice - Arsonist, The
+56. Thrice - Arsonist, The
     - Mason Sparkle - Lyrics
     - JohnieCanine - Expert Drums, Lyrics
-58. Tom Morello - Tom Morello Guitar Battle
+57. Tom Morello - Tom Morello Guitar Battle
     - _(original has rhythm instead of bass)_
     - _(instrumental)_
     - JohnieCanine - Expert Drums, Lyrics
-59. Velvet Revolver - Slither
+58. Velvet Revolver - Slither
     - JohnieCanine - Expert Drums, Lyrics
-60. Velvet Revolver - She Builds Quick Machines
+59. Velvet Revolver - She Builds Quick Machines
     - JohnieCanine - Expert Drums, Lyrics
-61. Velvet Revolver - Messages
+60. Velvet Revolver - Messages
     - JohnieCanine - Expert Drums, Lyrics
 
 ### Guitar Hero: Aerosmith:
-62. Aerosmith - Mama Kin
+61. Aerosmith - Mama Kin
     - Sygenysis, Nunchuck - Drums, Lyrics
     - _Note:_ Guitar Hero Aerosmith has audio from a 2008 re-record.  This custom used audio from the 1973 original.  The two versions are different, but I've merged them anyway and modified the drum chart to match the re-record.
 
 ### Guitar Hero On Tour:
-63. Europe - Rock the Night
+62. Europe - Rock the Night
     - FreestyleGames (Guitar Hero TV) - Lyrics, Pitch
-64. Freezepop - i am not your gameboy
+63. Freezepop - i am not your gameboy
     - Raspberriel - Lyrics, Pitch
-65. Incubus - Anna Molly
+64. Incubus - Anna Molly
     - fouriguy - Expert Drums
     - Jaded - Lyrics, Pitch
-66. Red Hot Chili Peppers - Knock Me Down
+65. Red Hot Chili Peppers - Knock Me Down
     - Raspberriel - Lyrics, Pitch
-67. Skid Row - Youth Gone Wild
+66. Skid Row - Youth Gone Wild
     - Debugmod12 - Expert Drums, Lyrics
 
 ### Guitar Hero On Tour: Decades:
-68. Red Hot Chili Peppers - Can't Stop
+67. Red Hot Chili Peppers - Can't Stop
     - highfine - Expert Drums, Lyrics
-69. Veruca Salt - Volcano Girls
+68. Veruca Salt - Volcano Girls
     - FreestyleGames (Guitar Hero TV) - Lyrics, Pitch
 
 ### Guitar Hero On Tour: Modern Hits:
-70. Dandy Warhols, The - Bohemian Like You
+69. Dandy Warhols, The - Bohemian Like You
     - FreestyleGames (Guitar Hero TV) - Lyrics, Pitch
-71. Kooks, The - Always Where I Need to Be
+70. Kooks, The - Always Where I Need to Be
     - Haggis - Expert Drums, Lyrics
 
 ---
@@ -325,7 +322,7 @@ _(none)_
 
 ---
 
-# 🟠 Lyrics _(19/194)_
+# 🟠 Lyrics _(19/193)_
 These tracks only have lyrics added and no additional playable charts.
 
 ### Guitar Hero:
@@ -397,7 +394,7 @@ _(none)_
 
 ---
 
-# 🔴 Nothing _(85/194)_
+# 🔴 Nothing _(85/193)_
 These tracks have no additional content.
 
 ### Guitar Hero:
@@ -523,7 +520,7 @@ _(none)_
 
 ---
 
-# 🟢 Official _(208)_
+# 🟢 Official _(209)_
 These tracks have an official full-band chart.  This project will not include them.  You can find them from the source listed.
 
 <sup>l</sup> original game had a studio recording or WaveGroup cover while the game listed has a live recording
@@ -644,120 +641,121 @@ These tracks have an official full-band chart.  This project will not include th
 99. Die Toten Hosen - Hier kommt Alex (Rock Band (Europe))
 100. Disturbed - Stricken (Rock Band 2 DLC)
 101. DragonForce - Through the Fire and Flames (Rock Band 3 DLC)
-102. Endless Sporadic, An - Impulse (Rock Band Network 2.0)
-103. Fall of Troy, The - F.C.P.R.E.M.I.X. (Rock Band 4 DLC)
-104. Foghat - Slow Ride (Rock Band 4 DLC)
-105. Guns N' Roses - Welcome to the Jungle (Fortnite Festival: Season 4 ft. Metallica)
-106. Heart - Barracuda (Rock Band 3 DLC)
-107. Iron Maiden - Number of the Beast, The (Rock Band DLC)
-108. Kaiser Chiefs - Ruby (LEGO Rock Band)
-109. Killers, The - When You Were Young (Rock Band)
-110. Killswitch Engage - My Curse (Rock Band DLC)
-111. KISS - Rock and Roll All Nite (Rock Band 3 DLC) <sup>l</sup>
-112. Lacuna Coil - Closer (Rock Band Metal Track Pack)
-113. Living Colour - Cult of Personality (Rock Band Blitz)
-114. Metallica - One (Guitar Hero: Metallica)
-115. Mountain - Mississippi Queen (Rock Band)
-116. Muse - Knights of Cydonia (Rock Band 4 DLC)
-117. Pat Benatar - Hit Me with Your Best Shot (Rock Band Classic Rock Track Pack)
-118. Pearl Jam - Even Flow (Rock Band 2 DLC)
-119. Poison - Talk Dirty to Me (Rock Band 3 DLC)
-120. Priestess - Lay Down (Guitar Hero: Smash Hits)
-121. Prototype - Way It Ends, The (Rock Band Network 2.0)
-122. Queens of the Stone Age - 3's and 7's (Rock Band Metal Track Pack)
-123. Rage Against the Machine - Bulls on Parade (Rock Band Metal Track Pack)
-124. Red Hot Chili Peppers - Suck My Kiss (Rock Band 2 DLC)
-125. Rise Against - Prayer of the Refugee (Rock Band 2 DLC)
-126. Santana - Black Magic Woman (Rock Band 3 DLC)
-127. Scorpions - Rock You Like a Hurricane (Rock Band 4 DLC)
-128. Slayer - Raining Blood (Rock Band 3 DLC)
-129. Slipknot - Before I Forget (Rock Band 3)
-130. Smashing Pumpkins, The - Cherub Rock (Rock Band)
-131. Social Distortion - Story of My Life (Rock Band 2 DLC)
-132. Sonic Youth - Kool Thing (Rock Band DLC)
-133. Stevie Ray Vaughan and Double Trouble - Pride and Joy (Rock Band 2 DLC)
-134. Strokes, The - Reptilia (Rock Band)
-135. Tenacious D. - Metal, The (Rock Band 2 DLC)
-136. Weezer - My Name Is Jonas (Rock Band 2 DLC)
-137. White Zombie - Black Sunshine (Rock Band 2 DLC)
-138. Who, The - Seeker, The (Rock Band 4)
+102. Eric Johnson - Cliffs of Dover
+103. Endless Sporadic, An - Impulse (Rock Band Network 2.0)
+104. Fall of Troy, The - F.C.P.R.E.M.I.X. (Rock Band 4 DLC)
+105. Foghat - Slow Ride (Rock Band 4 DLC)
+106. Guns N' Roses - Welcome to the Jungle (Fortnite Festival: Season 4 ft. Metallica)
+107. Heart - Barracuda (Rock Band 3 DLC)
+108. Iron Maiden - Number of the Beast, The (Rock Band DLC)
+109. Kaiser Chiefs - Ruby (LEGO Rock Band)
+110. Killers, The - When You Were Young (Rock Band)
+111. Killswitch Engage - My Curse (Rock Band DLC)
+112. KISS - Rock and Roll All Nite (Rock Band 3 DLC) <sup>l</sup>
+113. Lacuna Coil - Closer (Rock Band Metal Track Pack)
+114. Living Colour - Cult of Personality (Rock Band Blitz)
+115. Metallica - One (Guitar Hero: Metallica)
+116. Mountain - Mississippi Queen (Rock Band)
+117. Muse - Knights of Cydonia (Rock Band 4 DLC)
+118. Pat Benatar - Hit Me with Your Best Shot (Rock Band Classic Rock Track Pack)
+119. Pearl Jam - Even Flow (Rock Band 2 DLC)
+120. Poison - Talk Dirty to Me (Rock Band 3 DLC)
+121. Priestess - Lay Down (Guitar Hero: Smash Hits)
+122. Prototype - Way It Ends, The (Rock Band Network 2.0)
+123. Queens of the Stone Age - 3's and 7's (Rock Band Metal Track Pack)
+124. Rage Against the Machine - Bulls on Parade (Rock Band Metal Track Pack)
+125. Red Hot Chili Peppers - Suck My Kiss (Rock Band 2 DLC)
+126. Rise Against - Prayer of the Refugee (Rock Band 2 DLC)
+127. Santana - Black Magic Woman (Rock Band 3 DLC)
+128. Scorpions - Rock You Like a Hurricane (Rock Band 4 DLC)
+129. Slayer - Raining Blood (Rock Band 3 DLC)
+130. Slipknot - Before I Forget (Rock Band 3)
+131. Smashing Pumpkins, The - Cherub Rock (Rock Band)
+132. Social Distortion - Story of My Life (Rock Band 2 DLC)
+133. Sonic Youth - Kool Thing (Rock Band DLC)
+134. Stevie Ray Vaughan and Double Trouble - Pride and Joy (Rock Band 2 DLC)
+135. Strokes, The - Reptilia (Rock Band)
+136. Tenacious D. - Metal, The (Rock Band 2 DLC)
+137. Weezer - My Name Is Jonas (Rock Band 2 DLC)
+138. White Zombie - Black Sunshine (Rock Band 2 DLC)
+139. Who, The - Seeker, The (Rock Band 4)
 
 ### Guitar Hero III: Legends of Rock DLC:
-139. Aerosmith - Dream On (Fortnite Festival: Season 8 ft. Sabrina Carpenter)
-140. Avenged Sevenfold - Almost Easy (Rock Band 2)
-141. Boston - Peace of Mind (Rock Band Classic Rock Track Pack)
-142. Coldplay - Yellow (Rock Band 3 DLC)
-143. Def Leppard - Photograph (Live) (Rock Band 3 DLC) <sup>s</sup>
-144. Def Leppard - Rock of Ages (Live) (Rock Band 3 DLC) <sup>s</sup>
-145. Deftones - Hole in the Earth (Rock Band 2 DLC)
-146. DragonForce - Operation Ground and Pound (Rock Band 3 DLC)
-147. Foo Fighters - All My Life (Rock Band 2 DLC)
-148. Foo Fighters - Pretender, The (Rock Band 2 DLC)
-149. Foo Fighters - This Is a Call (Rock Band 2 DLC)
-150. Foreigner - Juke Box Hero (Rock Band DLC)
-151. Joe Satriani - Surfing with the Alien (Rock Band 2 DLC)
-152. Journey - Any Way You Want It (Rock Band 2)
-153. Kaiser Chiefs - I Predict a Riot (Rock Band 2 DLC)
-154. Kasabian - Shoot the Runner (Rock Band 2 DLC)
-155. Metallica - All Nightmare Long (Guitar Hero: World Tour DLC)
-156. Metallica - Broken, Beat and Scarred (Guitar Hero: World Tour DLC)
-157. Metallica - Cyanide (Guitar Hero: World Tour DLC)
-158. Metallica - Day That Never Comes, The (Guitar Hero: World Tour DLC)
-159. Metallica - End of the Line, The (Guitar Hero: World Tour DLC)
-160. Metallica - Judas Kiss, The (Guitar Hero: World Tour DLC)
-161. Metallica - My Apocalypse (Guitar Hero: World Tour DLC)
-162. Metallica - Suicide and Redemption J.H. (Guitar Hero: World Tour DLC)
-163. Metallica - Suicide and Redemption K.H. (Guitar Hero: World Tour DLC)
-164. Metallica - That Was Just Your Life (Guitar Hero: World Tour DLC)
-165. Metallica - Unforgiven III, The (Guitar Hero: World Tour DLC)
-166. Motörhead - (We Are) The Road Crew (Rock Band 2 DLC)
-167. Muse - Supermassive Black Hole (Guitar Hero: Warriors of Rock DLC)
-168. No Doubt - Don't Speak (Rock Band 2 DLC)
-169. No Doubt - Excuse Me Mr. (Rock Band 2 DLC)
-170. No Doubt - Sunday Morning (Rock Band 2 DLC)
-171. Steve Vai - For the Love of God (Rock Band Network 1.0) <sup>l</sup>
-172. Trust - Antisocial (Guitar Hero: World Tour)
-173. Used, The - Pretty Handsome Awkward (Guitar Hero 5 DLC)
+140. Aerosmith - Dream On (Fortnite Festival: Season 8 ft. Sabrina Carpenter)
+141. Avenged Sevenfold - Almost Easy (Rock Band 2)
+142. Boston - Peace of Mind (Rock Band Classic Rock Track Pack)
+143. Coldplay - Yellow (Rock Band 3 DLC)
+144. Def Leppard - Photograph (Live) (Rock Band 3 DLC) <sup>s</sup>
+145. Def Leppard - Rock of Ages (Live) (Rock Band 3 DLC) <sup>s</sup>
+146. Deftones - Hole in the Earth (Rock Band 2 DLC)
+147. DragonForce - Operation Ground and Pound (Rock Band 3 DLC)
+148. Foo Fighters - All My Life (Rock Band 2 DLC)
+149. Foo Fighters - Pretender, The (Rock Band 2 DLC)
+150. Foo Fighters - This Is a Call (Rock Band 2 DLC)
+151. Foreigner - Juke Box Hero (Rock Band DLC)
+152. Joe Satriani - Surfing with the Alien (Rock Band 2 DLC)
+153. Journey - Any Way You Want It (Rock Band 2)
+154. Kaiser Chiefs - I Predict a Riot (Rock Band 2 DLC)
+155. Kasabian - Shoot the Runner (Rock Band 2 DLC)
+156. Metallica - All Nightmare Long (Guitar Hero: World Tour DLC)
+157. Metallica - Broken, Beat and Scarred (Guitar Hero: World Tour DLC)
+158. Metallica - Cyanide (Guitar Hero: World Tour DLC)
+159. Metallica - Day That Never Comes, The (Guitar Hero: World Tour DLC)
+160. Metallica - End of the Line, The (Guitar Hero: World Tour DLC)
+161. Metallica - Judas Kiss, The (Guitar Hero: World Tour DLC)
+162. Metallica - My Apocalypse (Guitar Hero: World Tour DLC)
+163. Metallica - Suicide and Redemption J.H. (Guitar Hero: World Tour DLC)
+164. Metallica - Suicide and Redemption K.H. (Guitar Hero: World Tour DLC)
+165. Metallica - That Was Just Your Life (Guitar Hero: World Tour DLC)
+166. Metallica - Unforgiven III, The (Guitar Hero: World Tour DLC)
+167. Motörhead - (We Are) The Road Crew (Rock Band 2 DLC)
+168. Muse - Supermassive Black Hole (Guitar Hero: Warriors of Rock DLC)
+169. No Doubt - Don't Speak (Rock Band 2 DLC)
+170. No Doubt - Excuse Me Mr. (Rock Band 2 DLC)
+171. No Doubt - Sunday Morning (Rock Band 2 DLC)
+172. Steve Vai - For the Love of God (Rock Band Network 1.0) <sup>l</sup>
+173. Trust - Antisocial (Guitar Hero: World Tour)
+174. Used, The - Pretty Handsome Awkward (Guitar Hero 5 DLC)
 
 ### Guitar Hero: Aerosmith:
-174. Aerosmith - Back in the Saddle (Rock Band 3 DLC)
-175. Aerosmith - Livin' on the Edge (Rock Band 4 DLC)
-176. Aerosmith - Love in an Elevator (Rock Band 4 DLC)
-177. Aerosmith - Rag Doll (Rock Band 4 DLC)
-178. Aerosmith - Rats in the Cellar (Rock Band 4 DLC)
-179. Aerosmith - Sweet Emotion (Rock Band 3 DLC)
-180. Aerosmith - Toys in the Attic (Rock Band 4)
-181. Aerosmith - Train Kept A-Rollin' (Rock Band)
-182. Aerosmith - Walk This Way (Rock Band 3 DLC)
-183. Black Crowes, The - Hard to Handle (Rock Band DLC)
-184. Cheap Trick - Dream Police (Rock Band 3 DLC)
-185. Clash, The - Complete Control (Rock Band)
-186. Cult, The - She Sells Sanctuary (Rock Band 2 DLC)
-187. Joan Jett and the Blackhearts - I Hate Myself for Loving You (Rock Band 4 DLC)
-188. Run-D.M.C. - King of Rock (Rock Band 3 DLC)
-189. Run-D.M.C. - Walk This Way (ft. Aerosmith) (Fortnite Festival: Season 6 ft. Snoop Dogg)
-190. Stone Temple Pilots - Sex Type Thing (Rock Band DLC)
+175. Aerosmith - Back in the Saddle (Rock Band 3 DLC)
+176. Aerosmith - Livin' on the Edge (Rock Band 4 DLC)
+177. Aerosmith - Love in an Elevator (Rock Band 4 DLC)
+178. Aerosmith - Rag Doll (Rock Band 4 DLC)
+179. Aerosmith - Rats in the Cellar (Rock Band 4 DLC)
+180. Aerosmith - Sweet Emotion (Rock Band 3 DLC)
+181. Aerosmith - Toys in the Attic (Rock Band 4)
+182. Aerosmith - Train Kept A-Rollin' (Rock Band)
+183. Aerosmith - Walk This Way (Rock Band 3 DLC)
+184. Black Crowes, The - Hard to Handle (Rock Band DLC)
+185. Cheap Trick - Dream Police (Rock Band 3 DLC)
+186. Clash, The - Complete Control (Rock Band)
+187. Cult, The - She Sells Sanctuary (Rock Band 2 DLC)
+188. Joan Jett and the Blackhearts - I Hate Myself for Loving You (Rock Band 4 DLC)
+189. Run-D.M.C. - King of Rock (Rock Band 3 DLC)
+190. Run-D.M.C. - Walk This Way (ft. Aerosmith) (Fortnite Festival: Season 6 ft. Snoop Dogg)
+191. Stone Temple Pilots - Sex Type Thing (Rock Band DLC)
 
 ### Guitar Hero On Tour:
-191. Brian Setzer (credited to Stray Cats) - Stray Cat Strut (Rock Band 2 DLC)
-192. Doobie Brothers, The - China Grove (Rock Band 3)
-193. Jet - Are You Gonna Be My Girl (Rock Band)
-194. Nirvana - Breed (Rock Band 2 DLC)
-195. Ozzy Osbourne - I Don't Wanna Stop (Rock Band 2 DLC)
-196. Smash Mouth - All Star (Rock Band 2 DLC)
+192. Brian Setzer (credited to Stray Cats) - Stray Cat Strut (Rock Band 2 DLC)
+193. Doobie Brothers, The - China Grove (Rock Band 3)
+194. Jet - Are You Gonna Be My Girl (Rock Band)
+195. Nirvana - Breed (Rock Band 2 DLC)
+196. Ozzy Osbourne - I Don't Wanna Stop (Rock Band 2 DLC)
+197. Smash Mouth - All Star (Rock Band 2 DLC)
 
 ### Guitar Hero On Tour: Decades:
-197. Alien Ant Farm - Smooth Criminal (Rock Band 2 DLC)
-198. Darkness, The - I Believe in a Thing Called Love (Rock Band 3 DLC)
-199. Free - All Right Now (Rock Band Classic Rock Track Pack)
-200. Linkin Park - One Step Closer (Rock Band 2)
-201. Paramore - Crushcrushcrush (Rock Band Track Pack Vol. 1)
-202. Sammy Hagar - I Can't Drive 55 (Rock Band 4 DLC)
-203. Seether - Remedy (Rock Band Network 1.0)
-204. Tokio Hotel - Ready, Set, Go! (Rock Band 2 DLC)
-205. Weezer - Buddy Holly (Rock Band Track Pack Vol. 1)
+198. Alien Ant Farm - Smooth Criminal (Rock Band 2 DLC)
+199. Darkness, The - I Believe in a Thing Called Love (Rock Band 3 DLC)
+200. Free - All Right Now (Rock Band Classic Rock Track Pack)
+201. Linkin Park - One Step Closer (Rock Band 2)
+202. Paramore - Crushcrushcrush (Rock Band Track Pack Vol. 1)
+203. Sammy Hagar - I Can't Drive 55 (Rock Band 4 DLC)
+204. Seether - Remedy (Rock Band Network 1.0)
+205. Tokio Hotel - Ready, Set, Go! (Rock Band 2 DLC)
+206. Weezer - Buddy Holly (Rock Band Track Pack Vol. 1)
 
 ### Guitar Hero On Tour: Modern Hits:
-206. Black Tide - Shockwave (Rock Band Metal Track Pack)
-207. Endeverafter - I Wanna Be Your Man (Rock Band 2 DLC)
-208. Fratellis, The - Chelsea Dagger (Rock Band 4 DLC)
+207. Black Tide - Shockwave (Rock Band Metal Track Pack)
+208. Endeverafter - I Wanna Be Your Man (Rock Band 2 DLC)
+209. Fratellis, The - Chelsea Dagger (Rock Band 4 DLC)
