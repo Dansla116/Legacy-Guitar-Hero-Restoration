@@ -6,7 +6,7 @@ This project is dedicated to adding full-band charts to all the tracks from the 
 
 ---
 
-# 🟢 Complete _(18/193)_
+# 🟢 Complete _(19/193)_
 These tracks have charts for all four difficulties for the main band (Guitar, Bass, Drums, Vocals).  Instrumetal songs without vocals will also appear here.  These are considered complete, but may still benefit from rhythm, keys, or harmonies.
 
 ### Guitar Hero:
@@ -75,7 +75,8 @@ _(none)_
     - _Note:_ Guitar Hero III DLC has audio from a 2007 live recording.  The custom used audio from the 1976 original.  The two versions are so different, that merging them is unreasonable.  So I've opted to just keep the entire custom chart with the original recording.
 
 ### Guitar Hero: Aerosmith:
-_(none)_
+18. Aerosmith - Bright Light Fright
+    - SomeOldGuys - Drums, Lyrics, Pitch, Harmonies
 
 ### Guitar Hero On Tour:
 18. Lynyrd Skynyrd - I Know a Little
@@ -394,7 +395,7 @@ _(none)_
 
 ---
 
-# 🔴 Nothing _(85/193)_
+# 🔴 Nothing _(84/193)_
 These tracks have no additional content.
 
 ### Guitar Hero:
@@ -461,62 +462,61 @@ _(none)_
 ### Guitar Hero: Aerosmith:
 40. Aerosmith - Beyond Beautiful
     - _(original has rhythm instead of bass)_
-41. Aerosmith - Bright Light Fright
-42. Aerosmith - Combination
-43. Aerosmith - Draw the Line
-44. Aerosmith - Kings and Queens
-45. Aerosmith - Let the Music Do the Talking
+41. Aerosmith - Combination
+42. Aerosmith - Draw the Line
+43. Aerosmith - Kings and Queens
+44. Aerosmith - Let the Music Do the Talking
     - _(original has rhythm instead of bass)_
-46. Aerosmith - Make It
-47. Aerosmith - Movin' Out
-48. Aerosmith - No Surprize
+45. Aerosmith - Make It
+46. Aerosmith - Movin' Out
+47. Aerosmith - No Surprize
     - _(original has rhythm instead of bass)_
-49. Aerosmith - Nobody's Fault
-50. Aerosmith - Pandora's Box
-51. Aerosmith - Pink
-52. Aerosmith - Uncle Salty
-53. Joe Perry - Joe Perry Guitar Battle
+48. Aerosmith - Nobody's Fault
+49. Aerosmith - Pandora's Box
+50. Aerosmith - Pink
+51. Aerosmith - Uncle Salty
+52. Joe Perry - Joe Perry Guitar Battle
     - _(original has rhythm instead of bass)_
     - _(instrumental)_
-54. Joe Perry - Mercy
-55. Joe Perry - Shakin' My Cage
-56. Joe Perry - Talk Talkin'
+53. Joe Perry - Mercy
+54. Joe Perry - Shakin' My Cage
+55. Joe Perry - Talk Talkin'
     - _(original has rhythm instead of bass)_
-57. Kinks, The - All Day and All of the Night
-58. Lenny Kravitz - Always on the Run (ft. Slash)
-59. Mott the Hoople - All the Young Dudes
-60. New York Dolls - Personality Crisis
-61. Ted Nugent - Cat Scratch Fever
+56. Kinks, The - All Day and All of the Night
+57. Lenny Kravitz - Always on the Run (ft. Slash)
+58. Mott the Hoople - All the Young Dudes
+59. New York Dolls - Personality Crisis
+60. Ted Nugent - Cat Scratch Fever
 
 ### Guitar Hero On Tour:
-62. Beatsteaks - Monster
-63. Daughtry - What I Want (ft. Slash)
-64. Mademoiselle K - Ça Me Vexe
-65. Steve Miller Band - Jet Airliner
+61. Beatsteaks - Monster
+62. Daughtry - What I Want (ft. Slash)
+63. Mademoiselle K - Ça Me Vexe
+64. Steve Miller Band - Jet Airliner
 
 ### Guitar Hero On Tour: Decades:
-66. Finley - Diventerai Una Star
-67. Pereza - Estrella Polar
-68. Stone Temple Pilots - Down
+65. Finley - Diventerai Una Star
+66. Pereza - Estrella Polar
+67. Stone Temple Pilots - Down
 
 ### Guitar Hero On Tour: Modern Hits:
-69. Angels and Airwaves - Call to Arms
-70. Atreyu - Falling Down
-71. Avril Lavigne - When You're Gone
-72. Deluxe - Que No
-73. Donnas, The - What Do I Have to Do
-74. Duke Spirit, The - Lassoo
-75. Evanescence - Sweet Sacrifice
-76. Franz Ferdinand - Fallen, The
-77. Kings of Leon - On Call
-78. Klaxons - Golden Skans
-79. Lenny Kravitz - Where Are We Runnin'_
-80. Maxïmo Park - Our Velocity
-81. Modest Mouse - Dashboard
-82. Negramaro - Via Le Mani Dagli Occhi
-83. Phantom Planet - Do the Panic
-84. Phoenix - Napoleon Says
-85. Weezer - Everybody Get Dangerous
+68. Angels and Airwaves - Call to Arms
+69. Atreyu - Falling Down
+70. Avril Lavigne - When You're Gone
+71. Deluxe - Que No
+72. Donnas, The - What Do I Have to Do
+73. Duke Spirit, The - Lassoo
+74. Evanescence - Sweet Sacrifice
+75. Franz Ferdinand - Fallen, The
+76. Kings of Leon - On Call
+77. Klaxons - Golden Skans
+78. Lenny Kravitz - Where Are We Runnin'_
+79. Maxïmo Park - Our Velocity
+80. Modest Mouse - Dashboard
+81. Negramaro - Via Le Mani Dagli Occhi
+82. Phantom Planet - Do the Panic
+83. Phoenix - Napoleon Says
+84. Weezer - Everybody Get Dangerous
 
 ---
 
@@ -641,7 +641,7 @@ These tracks have an official full-band chart.  This project will not include th
 99. Die Toten Hosen - Hier kommt Alex (Rock Band (Europe))
 100. Disturbed - Stricken (Rock Band 2 DLC)
 101. DragonForce - Through the Fire and Flames (Rock Band 3 DLC)
-102. Eric Johnson - Cliffs of Dover
+102. Eric Johnson - Cliffs of Dover (Fortnite Festival: Season 16 TWINDRILL DIVA ft. Kasane Teto)
 103. Endless Sporadic, An - Impulse (Rock Band Network 2.0)
 104. Fall of Troy, The - F.C.P.R.E.M.I.X. (Rock Band 4 DLC)
 105. Foghat - Slow Ride (Rock Band 4 DLC)

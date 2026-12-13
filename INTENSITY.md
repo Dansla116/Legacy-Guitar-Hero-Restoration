@@ -226,39 +226,39 @@ This game does not have a traditional campaign in which songs become progressive
 
 | Artist | Song | Guitar | Reason | Bass/Rhythm | Reason |
 | --- | --- | :-: | --- | :-: | --- |
-| Finley | Diventerai Una Star | 2 | Setlist (EU) | _ |  |
-| Guano Apes | You Can't Stop Me | 2 | Setlist (EU) | _ |  |
-| Pereza | Estrella Polar | 2 | Setlist (EU) | _ |  |
-| Red Hot Chili Peppers | Can't Stop | 2 | Setlist (US)<br/> Encore (EU)<br/> Setlist (AU) | _ |  |
-| Smashing Pumpkins, The | Tarantula | 3 | Encore (US)<br/> Victory (EU)<br/> Encore (AU) | _ |  |
-| Stone Temple Pilots | Down | 3 | Encore (US)<br/> Encore (EU)<br/> Encore (AU) | _ |  |
-| Veruca Salt | Volcano Girls | 2 | Setlist (US) | _ |  |
+| Finley | Diventerai Una Star | 2 | Setlist (EU) | 2 | Setlist (EU) |
+| Guano Apes | You Can't Stop Me | 2 | Setlist (EU) | 2 | Setlist (EU) |
+| Pereza | Estrella Polar | 2 | Setlist (EU) | 2 | Setlist (EU) |
+| Red Hot Chili Peppers | Can't Stop | 2 | Setlist (US)<br/> Encore (EU)<br/> Setlist (AU) | 2 | Setlist (US)<br/> Encore (EU)<br/> Setlist (AU) |
+| Smashing Pumpkins, The | Tarantula | 3 | Encore (US)<br/> Victory (EU)<br/> Encore (AU) | 3 | Encore (US)<br/> Victory (EU)<br/> Encore (AU) |
+| Stone Temple Pilots | Down | 3 | Encore (US)<br/> Encore (EU)<br/> Encore (AU) | 3 | Encore (US)<br/> Encore (EU)<br/> Encore (AU) |
+| Veruca Salt | Volcano Girls | 2 | Setlist (US) | 2 | Setlist (US) |
 
 ### Guitar Hero On Tour: Modern Hits
 The US, EU, and JP versions of the game have different setlists, and songs shared between regions may appear in different campaign tiers out of ten.  Guitar intensity is half the average tier across only the regions in which the song appears, rounded down to the nearest integer.
 
 | Artist | Song | Guitar | Reason | Bass/Rhythm | Reason |
 | --- | --- | :-: | --- | :-: | --- |
-| 12 Stones | Adrenaline | 4 | 9th Set (US)<br>9 Average | _ |  |
-| Angels and Airwaves | Call to Arms | 3 | 5th Set (US)<br>7th Set (JP)<br>6 Average | _ |  |
-| Atreyu | Falling Down | 4 | 9th Set (US)<br>10th Set (JP)<br>9.5 Average | _ |  |
-| Avril Lavigne | When You're Gone | 0 | 1st Set (EU)<br>1st Set (JP)<br>1 Average | _ |  |
-| Bravery, The | Unconditional | 1 | 3rd Set (US)<br>3 Average | _ |  |
-| Dandy Warhols, The | Bohemian Like You | 1 | 3rd Set (EU)<br>3rd Set (JP)<br>3 Average | _ |  |
-| Deluxe | Que No | 1 | 3rd Set (EU)<br>3 Average | _ |  |
-| Donnas, The | What Do I Have to Do | 4 | 8th Set (US)<br>8 Average | _ |  |
-| Duke Spirit, The | Lassoo | 3 | 5th Set (US)<br>7th Set (JP)<br>6 Average | _ |  |
-| Evanescence | Sweet Sacrifice | 2 | 3rd Set (US)<br>6th Set (EU)<br>5th Set (JP)<br>4.67 Average | _ |  |
-| Franz Ferdinand | Fallen, The | 2 | 4th Set (US)<br>7th Set (EU)<br>6th Set (JP)<br>5.67 Average | _ |  |
-| Kings of Leon | On Call | 1 | 3rd Set (EU)<br>3rd Set (JP)<br>3 Average | _ |  |
-| Klaxons | Golden Skans | 0 | 1st Set (EU)<br>1st Set (JP)<br>1 Average | _ |  |
-| Kooks, The | Always Where I Need to Be | 4 | 8th Set (US)<br>9th Set (EU)<br>9th Set (JP)<br>8.67 Average | _ |  |
-| Lenny Kravitz | Where Are We Runnin'? | 1 | 1st Set (US)<br>4th Set (EU)<br>3rd Set (JP)<br>2.67 Average | _ |  |
-| Maxïmo Park | Our Velocity | 2 | 5th Set (EU)<br>4th Set (JP)<br>4.5 Average | _ |  |
-| Modest Mouse | Dashboard | 2 | 5th Set (US)<br>5 Average | _ |  |
-| Negramaro | Via Le Mani Dagli Occhi | 3 | 7th Set (EU)<br>7 Average | _ |  |
-| Offspring, The | Half-Truism | 2 | 4th Set (US)<br>7th Set (EU)<br>6th Set (JP)<br>5.67 Average | _ |  |
-| Phantom Planet | Do the Panic | 1 | 2nd Set (US)<br>4th Set (JP)<br>3 Average | _ |  |
-| Phoenix | Napoleon Says | 2 | 5th Set (EU)<br>5 Average | _ |  |
-| Weezer | Everybody Get Dangerous | 3 | 6th Set (US)<br>8th Set (EU)<br>8th Set (JP)<br>7.33 Average | _ |  |
-| Yellowcard | Lights and Sounds | 3 | 7th Set (US)<br>7 Average | _ |  |
+| 12 Stones | Adrenaline | 4 | 9th Set (US)<br>9 Average | 4 | 9th Set (US)<br>9 Average |
+| Angels and Airwaves | Call to Arms | 3 | 5th Set (US)<br>7th Set (JP)<br>6 Average | 3 | 5th Set (US)<br>7th Set (JP)<br>6 Average |
+| Atreyu | Falling Down | 4 | 9th Set (US)<br>10th Set (JP)<br>9.5 Average | 4 | 9th Set (US)<br>10th Set (JP)<br>9.5 Average |
+| Avril Lavigne | When You're Gone | 0 | 1st Set (EU)<br>1st Set (JP)<br>1 Average | 0 | 1st Set (EU)<br>1st Set (JP)<br>1 Average |
+| Bravery, The | Unconditional | 1 | 3rd Set (US)<br>3 Average | 1 | 3rd Set (US)<br>3 Average |
+| Dandy Warhols, The | Bohemian Like You | 1 | 3rd Set (EU)<br>3rd Set (JP)<br>3 Average | 1 | 3rd Set (EU)<br>3rd Set (JP)<br>3 Average |
+| Deluxe | Que No | 1 | 3rd Set (EU)<br>3 Average | 1 | 3rd Set (EU)<br>3 Average |
+| Donnas, The | What Do I Have to Do | 4 | 8th Set (US)<br>8 Average | 4 | 8th Set (US)<br>8 Average |
+| Duke Spirit, The | Lassoo | 3 | 5th Set (US)<br>7th Set (JP)<br>6 Average | 3 | 5th Set (US)<br>7th Set (JP)<br>6 Average |
+| Evanescence | Sweet Sacrifice | 2 | 3rd Set (US)<br>6th Set (EU)<br>5th Set (JP)<br>4.67 Average | 2 | 3rd Set (US)<br>6th Set (EU)<br>5th Set (JP)<br>4.67 Average |
+| Franz Ferdinand | Fallen, The | 2 | 4th Set (US)<br>7th Set (EU)<br>6th Set (JP)<br>5.67 Average | 2 | 4th Set (US)<br>7th Set (EU)<br>6th Set (JP)<br>5.67 Average |
+| Kings of Leon | On Call | 1 | 3rd Set (EU)<br>3rd Set (JP)<br>3 Average | 1 | 3rd Set (EU)<br>3rd Set (JP)<br>3 Average |
+| Klaxons | Golden Skans | 0 | 1st Set (EU)<br>1st Set (JP)<br>1 Average | 0 | 1st Set (EU)<br>1st Set (JP)<br>1 Average |
+| Kooks, The | Always Where I Need to Be | 4 | 8th Set (US)<br>9th Set (EU)<br>9th Set (JP)<br>8.67 Average | 4 | 8th Set (US)<br>9th Set (EU)<br>9th Set (JP)<br>8.67 Average |
+| Lenny Kravitz | Where Are We Runnin'? | 1 | 1st Set (US)<br>4th Set (EU)<br>3rd Set (JP)<br>2.67 Average | 1 | 1st Set (US)<br>4th Set (EU)<br>3rd Set (JP)<br>2.67 Average |
+| Maxïmo Park | Our Velocity | 2 | 5th Set (EU)<br>4th Set (JP)<br>4.5 Average | 2 | 5th Set (EU)<br>4th Set (JP)<br>4.5 Average |
+| Modest Mouse | Dashboard | 2 | 5th Set (US)<br>5 Average | 2 | 5th Set (US)<br>5 Average |
+| Negramaro | Via Le Mani Dagli Occhi | 3 | 7th Set (EU)<br>7 Average | 3 | 7th Set (EU)<br>7 Average |
+| Offspring, The | Half-Truism | 2 | 4th Set (US)<br>7th Set (EU)<br>6th Set (JP)<br>5.67 Average | 2 | 4th Set (US)<br>7th Set (EU)<br>6th Set (JP)<br>5.67 Average |
+| Phantom Planet | Do the Panic | 1 | 2nd Set (US)<br>4th Set (JP)<br>3 Average | 1 | 2nd Set (US)<br>4th Set (JP)<br>3 Average |
+| Phoenix | Napoleon Says | 2 | 5th Set (EU)<br>5 Average | 2 | 5th Set (EU)<br>5 Average |
+| Weezer | Everybody Get Dangerous | 3 | 6th Set (US)<br>8th Set (EU)<br>8th Set (JP)<br>7.33 Average | 3 | 6th Set (US)<br>8th Set (EU)<br>8th Set (JP)<br>7.33 Average |
+| Yellowcard | Lights and Sounds | 3 | 7th Set (US)<br>7 Average | 3 | 7th Set (US)<br>7 Average |
