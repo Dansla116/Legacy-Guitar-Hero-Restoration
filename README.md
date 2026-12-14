@@ -6,7 +6,7 @@ This project is dedicated to adding full-band charts to all the tracks from the 
 
 ---
 
-# 🟢 Complete _(19/193)_
+# 🟢 Complete _(20/193)_
 These tracks have charts for all four difficulties for the main band (Guitar, Bass, Drums, Vocals).  Instrumetal songs without vocals will also appear here.  These are considered complete, but may still benefit from rhythm, keys, or harmonies.
 
 ### Guitar Hero:
@@ -79,7 +79,10 @@ _(none)_
     - SomeOldGuys - Drums, Lyrics, Pitch, Harmonies
 
 ### Guitar Hero On Tour:
-18. Lynyrd Skynyrd - I Know a Little
+19. Los Lonely Boys - Heaven
+    - 4EverfreeBrony - Expert Drums
+    - Dansla116 - Easy-Hard Drums, Lyrics, Pitch
+20. Lynyrd Skynyrd - I Know a Little
     - Sygenysis, Nunchuck - Drums, Lyrics, Pitch
 
 ### Guitar Hero On Tour: Decades:
@@ -281,45 +284,6 @@ These tracks have one or more charts not included in the original game and lyric
     - FreestyleGames (Guitar Hero TV) - Lyrics, Pitch
 70. Kooks, The - Always Where I Need to Be
     - Haggis - Expert Drums, Lyrics
-
----
-
-# 🟡 Any Additional Chart but no Lyrics _(1/194)_
-These tracks have one or more charts not featured in the original game, but also do not have lyrics like they should.
-
-### Guitar Hero:
-_(none)_
-
-### Guitar Hero II:
-_(none)_
-
-### Guitar Hero II (Xbox 360):
-_(none)_
-
-### Guitar Hero II (Xbox 360) DLC:
-_(none)_
-
-### Guitar Hero Encore: Rocks the 80s:
-_(none)_
-
-### Guitar Hero III: Legends of Rock:
-_(none)_
-
-### Guitar Hero III: Legends of Rock DLC:
-_(none)_
-
-### Guitar Hero: Aerosmith:
-_(none)_
-
-### Guitar Hero On Tour:
-1. Los Lonely Boys - Heaven
-   - 4EverfreeBrony - Expert Drums
-
-### Guitar Hero On Tour: Decades:
-_(none)_
-
-### Guitar Hero On Tour: Modern Hits:
-_(none)_
 
 ---
 
