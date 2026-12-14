@@ -56,7 +56,7 @@ For main-setlist songs, intensity is the song's campaign tier out of eight minus
 | Noble Rot | Kicked to the Curb | _ |  | _ |  |
 | Acro-Brats, The | Laughtrack | _ |  | _ |  |
 | Shadows Fall | Light That Blinds, The | 4 | GuitarZero132 | _ |  |
-| Amazing Crowns, The | Mr. Fix-It | _ |  | _ |  |
+| Amazing Crowns, The | Mr. Fix-It | 3 | CapnKris | 3 | CapnKris |
 | Every Time I Die | New Black, The | 3 | Chainsaw Octopus | 2 | Chainsaw Octopus |
 | Breaking Wheel | One for the Road | _ |  | _ |  |
 | Neighborhoods, The | Parasite | _ |  | _ |  |

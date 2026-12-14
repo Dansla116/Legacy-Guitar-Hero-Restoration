@@ -6,7 +6,7 @@ This project is dedicated to adding full-band charts to all the tracks from the 
 
 ---
 
-# 🟢 Complete _(20/193)_
+# 🟢 Complete _(21/193)_
 These tracks have charts for all four difficulties for the main band (Guitar, Bass, Drums, Vocals).  Instrumetal songs without vocals will also appear here.  These are considered complete, but may still benefit from rhythm, keys, or harmonies.
 
 ### Guitar Hero:
@@ -19,18 +19,20 @@ These tracks have charts for all four difficulties for the main band (Guitar, Ba
    - Mason Sparkle - Expert Drums, Lyrics
    - Bubblicious11 - Pitch
    - Dansla116 - Easy-Hard Drums, Harmonies, Guitar Solo Events
-3. Buckethead - Jordan
+3. Amazing Crowns, The - Mr. Fix-It
+   - CapnKris - Drums, Lyrics, Pitch, Harmonies, Keys
+4. Buckethead - Jordan
    - _(instrumental)_
    - Dansla116 - Drums, Guitar Solo Events
-4. Count Zero - Radium Eyes
+5. Count Zero - Radium Eyes
    - Dansla116 - Drums, Lyrics, Guitar Solo Events
    - Bubblicious11 - Pitch
-5. Dethklok - Thunderhorse
+6. Dethklok - Thunderhorse
    - oBLINKxONCEo - Lyrics, Pitch
    - Dansla116 - Drums
-6. Every Time I Die - New Black, The
+7. Every Time I Die - New Black, The
    - Chainsaw Octopus - Drums, Lyrics, Pitch
-7. Living End, The - Carry Me Home
+8. Living End, The - Carry Me Home
    - Dansla116 - Drums
    - Raspberriel - Lyrics, Pitch
 
@@ -39,50 +41,50 @@ These tracks have charts for all four difficulties for the main band (Guitar, Ba
 _(none)_
 
 ### Guitar Hero II (Xbox 360) DLC:
-8. Atreyu - Ex's and Oh's
+9. Atreyu - Ex's and Oh's
    - Paulo de Bourgogne - Expert 4-Lane Drums
    - Dansla116 - Easy-Hard Pro Drums, Lyrics, Pitch, Guitar Solo Events
    - _Note<sup>1</sup>:_ Converted Paulo de Bourgogne's Expert 4-Lane Drums to Pro Drums.  They had Easy-Hard charts, but the only difference was one lane removed per difficulty lower than Expert.  So I re-derived all the difficulties from Expert.
    - _Note<sup>2</sup>:_ Guitar Hero II (Xbox 360) DLC seems to have louder Guitar and Bass stems than everything else.  So I've reduced those by 5dB.
 
 ### Guitar Hero Encore: Rocks the 80s:
-9. Accept - Balls to the Wall
+10. Accept - Balls to the Wall
    - Ghostbyob - Drums, Lyrics, Pitch
-10. Faster Pussycat - Bathroom Wall
+11. Faster Pussycat - Bathroom Wall
     - Sygenysis, Nunchuck - Drums, Lyrics, Pitch
 
 ### Guitar Hero III: Legends of Rock:
-11. Backyard Babies - Minus Celsius
+12. Backyard Babies - Minus Celsius
     - TheWay123, yb6 - Drums, Lyrics, Pitch, Harmonies
-12. Sex Pistols - Anarchy in the U.K_
+13. Sex Pistols - Anarchy in the U.K_
     - Sygenysis, Nunchuck - Drums, Lyrics, Pitch, Harmonies, Guitar, Bass
     - _Note:_ Guitar Hero III has audio from a 2007 re-record.  This custom used audio from the 1976 original.  The two versions are so different, that merging them is unreasonable.  So I've opted to just keep the entire custom chart with the original recording.
 
 ### Guitar Hero III: Legends of Rock DLC:
-13. Buckethead - Soothsayer
+14. Buckethead - Soothsayer
     - _(instrumental)_
     - Dansla116 - Drums, Guitar Solo Events
-14. DragonForce - Heroes of Our Time
+15. DragonForce - Heroes of Our Time
     - _(original has rhythm instead of bass)_
     - Mickelräven - Bass, Drums, Lyrics, Pitch
-15. DragonForce - Revolution Deathsquad
+16. DragonForce - Revolution Deathsquad
     - _(original has rhythm instead of bass)_
     - YoShibyl - Bass, Drums, Lyrics, Pitch
-16. Linkin Park - No More Sorrow
+17. Linkin Park - No More Sorrow
     - MB1Nightmare - Drums, Lyrics, Pitch, Harmonies
-17. Sex Pistols - Problems (Live)
+18. Sex Pistols - Problems (Live)
     - Sygenysis, Nunchuck - Drums, Lyrics, Pitch
     - _Note:_ Guitar Hero III DLC has audio from a 2007 live recording.  The custom used audio from the 1976 original.  The two versions are so different, that merging them is unreasonable.  So I've opted to just keep the entire custom chart with the original recording.
 
 ### Guitar Hero: Aerosmith:
-18. Aerosmith - Bright Light Fright
+19. Aerosmith - Bright Light Fright
     - SomeOldGuys - Drums, Lyrics, Pitch, Harmonies
 
 ### Guitar Hero On Tour:
-19. Los Lonely Boys - Heaven
+20. Los Lonely Boys - Heaven
     - 4EverfreeBrony - Expert Drums
     - Dansla116 - Easy-Hard Drums, Lyrics, Pitch
-20. Lynyrd Skynyrd - I Know a Little
+21. Lynyrd Skynyrd - I Know a Little
     - Sygenysis, Nunchuck - Drums, Lyrics, Pitch
 
 ### Guitar Hero On Tour: Decades:
@@ -359,7 +361,7 @@ _(none)_
 
 ---
 
-# 🔴 Nothing _(84/193)_
+# 🔴 Nothing _(83/193)_
 These tracks have no additional content.
 
 ### Guitar Hero:
@@ -380,107 +382,106 @@ These tracks have no additional content.
     - _(original has rhythm instead of bass)_
 13. Aerosmith - Last Child
     - _(original has rhythm instead of bass)_
-14. Amazing Crowns, The - Mr. Fix-It
-15. Breaking Wheel - One for the Road
-16. Dick Dale - Misirlou
+14. Breaking Wheel - One for the Road
+15. Dick Dale - Misirlou
     - _(instrumental)_
-17. Iggy Pop and the Stooges - Search and Destroy
-18. Last Vegas, The - Raw Dog
-19. Neighborhoods, The - Parasite
-20. Rolling Stones, The - Can't You Hear Me Knocking
+16. Iggy Pop and the Stooges - Search and Destroy
+17. Last Vegas, The - Raw Dog
+18. Neighborhoods, The - Parasite
+19. Rolling Stones, The - Can't You Hear Me Knocking
     - _(original has rhythm instead of bass)_
-21. VAGIANT - FTK
-22. Valient Thorr - Fall of Pangea
-23. Voivod - X-Stream, The
+20. VAGIANT - FTK
+21. Valient Thorr - Fall of Pangea
+22. Voivod - X-Stream, The
 
 ### Guitar Hero II (Xbox 360):
-24. Noble Rot - Kicked to the Curb
-25. Ounce of Self - Drink Up
-26. Pearl Jam - Life Wasted
-27. Rancid - Salvation
+23. Noble Rot - Kicked to the Curb
+24. Ounce of Self - Drink Up
+25. Pearl Jam - Life Wasted
+26. Rancid - Salvation
 
 ### Guitar Hero II (Xbox 360) DLC:
-28. Bled, The - You Should Be Ashamed of Myself
-29. Los Rodriguez - Sin Documentos
-30. Maylene and the Sons of Disaster - Memories of the Grove
-31. Pleymo - Sept
+27. Bled, The - You Should Be Ashamed of Myself
+28. Los Rodriguez - Sin Documentos
+29. Maylene and the Sons of Disaster - Memories of the Grove
+30. Pleymo - Sept
 
 ### Guitar Hero Encore: Rocks the 80s:
-32. Oingo Boingo - Only a Lad
+31. Oingo Boingo - Only a Lad
 
 ### Guitar Hero III: Legends of Rock:
 _(none)_
 
 ### Guitar Hero III: Legends of Rock DLC:
-33. Coldplay - God Put a Smile upon Your Face
-34. God of War II - End Begins (to Rock), The
+32. Coldplay - God Put a Smile upon Your Face
+33. God of War II - End Begins (to Rock), The
     - _(instrumental)_
-35. L70ETC - I Am Murloc
-36. Motörhead - Motörhead
-37. Motörhead - Stay Clean
-38. Muse - Exo-Politics
-39. Steve Ouimette - Top Gun Anthem
+34. L70ETC - I Am Murloc
+35. Motörhead - Motörhead
+36. Motörhead - Stay Clean
+37. Muse - Exo-Politics
+38. Steve Ouimette - Top Gun Anthem
     - _(instrumental)_
 
 
 ### Guitar Hero: Aerosmith:
-40. Aerosmith - Beyond Beautiful
+39. Aerosmith - Beyond Beautiful
     - _(original has rhythm instead of bass)_
-41. Aerosmith - Combination
-42. Aerosmith - Draw the Line
-43. Aerosmith - Kings and Queens
-44. Aerosmith - Let the Music Do the Talking
+40. Aerosmith - Combination
+41. Aerosmith - Draw the Line
+42. Aerosmith - Kings and Queens
+43. Aerosmith - Let the Music Do the Talking
     - _(original has rhythm instead of bass)_
-45. Aerosmith - Make It
-46. Aerosmith - Movin' Out
-47. Aerosmith - No Surprize
+44. Aerosmith - Make It
+45. Aerosmith - Movin' Out
+46. Aerosmith - No Surprize
     - _(original has rhythm instead of bass)_
-48. Aerosmith - Nobody's Fault
-49. Aerosmith - Pandora's Box
-50. Aerosmith - Pink
-51. Aerosmith - Uncle Salty
-52. Joe Perry - Joe Perry Guitar Battle
+47. Aerosmith - Nobody's Fault
+48. Aerosmith - Pandora's Box
+49. Aerosmith - Pink
+50. Aerosmith - Uncle Salty
+51. Joe Perry - Joe Perry Guitar Battle
     - _(original has rhythm instead of bass)_
     - _(instrumental)_
-53. Joe Perry - Mercy
-54. Joe Perry - Shakin' My Cage
-55. Joe Perry - Talk Talkin'
+52. Joe Perry - Mercy
+53. Joe Perry - Shakin' My Cage
+54. Joe Perry - Talk Talkin'
     - _(original has rhythm instead of bass)_
-56. Kinks, The - All Day and All of the Night
-57. Lenny Kravitz - Always on the Run (ft. Slash)
-58. Mott the Hoople - All the Young Dudes
-59. New York Dolls - Personality Crisis
-60. Ted Nugent - Cat Scratch Fever
+55. Kinks, The - All Day and All of the Night
+56. Lenny Kravitz - Always on the Run (ft. Slash)
+57. Mott the Hoople - All the Young Dudes
+58. New York Dolls - Personality Crisis
+59. Ted Nugent - Cat Scratch Fever
 
 ### Guitar Hero On Tour:
-61. Beatsteaks - Monster
-62. Daughtry - What I Want (ft. Slash)
-63. Mademoiselle K - Ça Me Vexe
-64. Steve Miller Band - Jet Airliner
+60. Beatsteaks - Monster
+61. Daughtry - What I Want (ft. Slash)
+62. Mademoiselle K - Ça Me Vexe
+63. Steve Miller Band - Jet Airliner
 
 ### Guitar Hero On Tour: Decades:
-65. Finley - Diventerai Una Star
-66. Pereza - Estrella Polar
-67. Stone Temple Pilots - Down
+64. Finley - Diventerai Una Star
+65. Pereza - Estrella Polar
+66. Stone Temple Pilots - Down
 
 ### Guitar Hero On Tour: Modern Hits:
-68. Angels and Airwaves - Call to Arms
-69. Atreyu - Falling Down
-70. Avril Lavigne - When You're Gone
-71. Deluxe - Que No
-72. Donnas, The - What Do I Have to Do
-73. Duke Spirit, The - Lassoo
-74. Evanescence - Sweet Sacrifice
-75. Franz Ferdinand - Fallen, The
-76. Kings of Leon - On Call
-77. Klaxons - Golden Skans
-78. Lenny Kravitz - Where Are We Runnin'_
-79. Maxïmo Park - Our Velocity
-80. Modest Mouse - Dashboard
-81. Negramaro - Via Le Mani Dagli Occhi
-82. Phantom Planet - Do the Panic
-83. Phoenix - Napoleon Says
-84. Weezer - Everybody Get Dangerous
+67. Angels and Airwaves - Call to Arms
+68. Atreyu - Falling Down
+69. Avril Lavigne - When You're Gone
+70. Deluxe - Que No
+71. Donnas, The - What Do I Have to Do
+72. Duke Spirit, The - Lassoo
+73. Evanescence - Sweet Sacrifice
+74. Franz Ferdinand - Fallen, The
+75. Kings of Leon - On Call
+76. Klaxons - Golden Skans
+77. Lenny Kravitz - Where Are We Runnin'_
+78. Maxïmo Park - Our Velocity
+79. Modest Mouse - Dashboard
+80. Negramaro - Via Le Mani Dagli Occhi
+81. Phantom Planet - Do the Panic
+82. Phoenix - Napoleon Says
+83. Weezer - Everybody Get Dangerous
 
 ---
 
