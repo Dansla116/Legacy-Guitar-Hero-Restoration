@@ -14,7 +14,7 @@ For main-setlist songs, intensity is the song's campaign tier out of six minus o
 | Black Label Society | Fire it Up | 3 | GuitarZero132 |
 | Artillery | Breaking Wheel, The | 4 |
 | Acro-Brats, The | Callout | 3 |
-| Bags, The | Cavemen Rejoice | 3 |
+| Bags, The | Cavemen Rejoice | 2 | Samyaza |
 | Drist | Decontrol | 4 | fouriguy |
 | Upper Crust, The | Eureka, I've Found Love | 2 |
 | Made in Mexico | Farewell Myth | 2 | highfine |
